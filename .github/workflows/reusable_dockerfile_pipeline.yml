@@ -35,7 +35,7 @@ jobs:
       not_a_fork: ${{ steps.setting_logic.outputs.not_a_fork }}
     steps:
       - name: Checkout
-        uses: "actions/checkout@v4"
+        uses: "actions/checkout@v5"
 
       - name: Add vars to ENV
         id: setting_env
@@ -147,7 +147,7 @@ jobs:
   #   runs-on: "ubuntu-latest"
   #   steps:
   #     - name: Checkout
-  #       uses: "actions/checkout@v4"
+  #       uses: "actions/checkout@v5"
 
   #     - name: Build
   #       uses: docker/build-push-action@v6
@@ -226,7 +226,7 @@ jobs:
 
       - name: Checkout
         if: ${{ steps.run_check.outputs.run == 'true'}}
-        uses: "actions/checkout@v4"
+        uses: "actions/checkout@v5"
 
       - name: Login to ${{ matrix.registry.name }}
         if: ${{ steps.run_check.outputs.run == 'true'}}
